@@ -13,20 +13,20 @@ I focus on developing practical, scalable, and user-friendly software solutions 
 - 💡 I enjoy solving problems and writing clean, maintainable code.
 - 🤝 Open to collaboration and interesting software development projects.
 ## 🛠️ Technical Skills
-Programming Languages & Technologies
+### Programming Languages & Technologies
 
 <p>
 <img src="https://skillicons.dev/icons?i=cs,dotnet,js,html,css" />
 <!-- <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,html,css" /> -->
 </p>
 
-Tools & Development Environment
+### Tools & Development Environment
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode" />
 </p>
 
-Core Areas
+### Core Areas
 - C#
 - .NET & ASP.NET Core
 - ASP.NET MVC
